@@ -1,24 +1,17 @@
 {
-  "version": "2.7.2",
-  "release_date": "2026-11-25T23:31:41.684790+00:00",
+  "version": "2.7.3",
+  "release_date": "2026-12-01T01:01:48.615315+00:00",
   "min_supported_version": "1.0.0",
-  "mandatory": false,
+  "mandatory": true,
   "channel": "stable",
-  "size_bytes": 143910157,
-  "sha256": "5272e2d9c171c2d3270d1532b91afec2709e5c523fb4f46b57b3a462bc35033d",
-  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.7.2/Threads2Video_Setup_v2.7.2.exe",
+  "size_bytes": 144296439,
+  "sha256": "3802dab71d3779585b4a65b4347ba06eeeefee54ea4551e8f0d26b8e8cef2cd5",
+  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.7.3/Threads2Video_Setup_v2.7.3.exe",
   "changelog": [
-    "Ra mắt tab Truyện (📖 Truyện): hỗ trợ dựng video kể chuyện và tin nhắn hội thoại kèm panel tiêu đề chuyển sắc, xem trước bố cục 9:16 trực tiếp và tích hợp Gemini tự động viết kịch bản.",
-    "Tab Truyện: thêm 10 bảng màu cho panel tiêu đề, nút Copy prompt để dán vào ChatGPT/Gemini/Claude không cần API key, giữ một giọng đọc xuyên suốt cả truyện, tự xoay video nền ngẫu nhiên sau mỗi video (nút 🎲 Đổi để đổi ngay) và ghi nhớ cài đặt cho lần mở sau.",
-    "Bản thảo CapCut của video truyện nay có đầy đủ panel tiêu đề ở đáy, áp dụng cả khi xuất lại dự án cũ từ tab Dự án.",
-    "Khắc phục lỗi giọng đọc đọc sai các từ đã được che trên thẻ (VD: đ*o, đ.m); giọng đọc nay luôn dùng nội dung gốc kèm quy tắc phát âm, kể cả khi bật Dịch AI. Làm mới giao diện 4 tab chính nổi bật, dễ chuyển đổi hơn.",
-    "Khắc phục triệt để lỗi treo cứng khi quét bình luận trên các bài viết dài hoặc đường dẫn có hậu tố /media; nâng ngưỡng bộ nhớ trình duyệt và tự động làm mới phiên quét tức thì khi người dùng bấm Dừng quét rồi quét lại.",
-    "Khắc phục triệt để lỗi mất tiếng khi nghe thử giọng đọc hoặc SFX sau lúc cắm/rút tai nghe hoặc đổi thiết bị phát âm thanh trên Windows; đồng thời tối ưu tự động chuyển model dự phòng khi Gemini chạm giới hạn tần suất (HTTP 429).",
-    "Tối ưu tệp âm thanh mặc định khi bung ảnh đính kèm, khắc phục lỗi thao tác nút bấm trong trình sửa hội thoại và tinh chỉnh hiển thị phông chữ giao diện ổn định hơn trên Windows.",
-    "Meme video nay phát trọn vẹn (tối đa 2,5 giây), người bình luận không còn trùng giọng với chủ bài, ảnh đính kèm được lưu vào thư mục dự án để dựng lại không bị mất; tab Truyện thêm nút 🔊 Nghe thử giọng và nút tạo hết kịch bản trong kho liên tục.",
-    "Đồng bộ âm thanh hiệu ứng bung ảnh giữa hộp thoại nghe thử và video xuất ra, giữ đúng thời lượng dừng xem ảnh đã cài đặt; căn chỉnh vị trí & tỉ lệ meme trong bản thảo CapCut khớp với khung xem trước, bổ sung nhấp đúp mở nhanh trình xem trước và lưu giữ nội dung hiển thị chỉnh tay.",
-    "Ra mắt tab Studio thẻ (🃏 Studio thẻ): tự do đặt và đổi cỡ thẻ Threads chuẩn giao diện thật trên khung xem trước 9:16 (hỗ trợ cửa sổ phóng to, tự căn giữa, giữ nguyên bố cục cho mọi thẻ), AI viết kịch bản kèm lời đọc TTS riêng, nút Copy prompt dùng ngoài không cần API key và tự ẩn thẻ khi meme phát trên cả MP4 lẫn bản thảo CapCut.",
-    "Cải thiện dịch AI theo ngữ cảnh hội thoại (nhận diện vai trò tác giả/bình luận/trả lời để xưng hô nhất quán, dịch mạch lạc bài viết tách đoạn và tự xử lý bài dài theo lô); làm mới video nền mặc định chuyển động mượt mà hơn."
+    "Studio thẻ: bổ sung bộ ảnh đại diện ngẫu nhiên trong thư mục avatar, nút chọn nhanh 🎲, nút mở thư mục avatar và bộ 50 tên hiển thị ngẫu nhiên đa dạng.",
+    "Bổ sung tùy chọn xử lý video nền (lật ngang nền, nhiễu vi mô nhẹ) và xóa metadata tệp MP4 xuất ra trong Cài đặt Xuất video và Studio thẻ.",
+    "Kích hoạt bản quyền: bổ sung nút Nhận Key Dùng Thử nhanh qua Bot Zalo ngay trong hộp thoại bản quyền cùng hướng dẫn và kênh liên hệ chính thức.",
+    "Khắc phục lỗi xuất video khi bài viết có nhiều bình luận dài, tối ưu bộ nhớ khởi động, tự động dọn tệp cập nhật cũ và nâng cao độ ổn định khi cài đặt."
   ],
-  "signature": "936780a494a8e6576e4c8773922b7364da79f230f1d2bb4ec7631b943c794700bfef089e12773e8138754eb7bb7f98b0318d31f06d2192fb33b0ce40ae13c308"
+  "signature": "8169e172d56c26ea6d2898020492921ad306399d30e2c00f076eb4c1873bc79a42b56c52a65eb77095ef586ab9e0cd57760b4d75b7d35ddceabd499177303506"
 }
