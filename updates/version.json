@@ -1,17 +1,17 @@
 {
-  "version": "2.7.3",
-  "release_date": "2026-12-01T01:01:48.615315+00:00",
+  "version": "2.7.4",
+  "release_date": "2026-12-02T18:39:27.136569+00:00",
   "min_supported_version": "1.0.0",
-  "mandatory": true,
+  "mandatory": false,
   "channel": "stable",
-  "size_bytes": 144296439,
-  "sha256": "3802dab71d3779585b4a65b4347ba06eeeefee54ea4551e8f0d26b8e8cef2cd5",
-  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.7.3/Threads2Video_Setup_v2.7.3.exe",
+  "size_bytes": 144374815,
+  "sha256": "fe577e4935bcddb22e2d03ced6e49feb7b67eb7a3e599e0320c4062a541c8a03",
+  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.7.4/Threads2Video_Setup_v2.7.4.exe",
   "changelog": [
-    "Studio thẻ: bổ sung bộ ảnh đại diện ngẫu nhiên trong thư mục avatar, nút chọn nhanh 🎲, nút mở thư mục avatar và bộ 50 tên hiển thị ngẫu nhiên đa dạng.",
-    "Bổ sung tùy chọn xử lý video nền (lật ngang nền, nhiễu vi mô nhẹ) và xóa metadata tệp MP4 xuất ra trong Cài đặt Xuất video và Studio thẻ.",
-    "Kích hoạt bản quyền: bổ sung nút Nhận Key Dùng Thử nhanh qua Bot Zalo ngay trong hộp thoại bản quyền cùng hướng dẫn và kênh liên hệ chính thức.",
-    "Khắc phục lỗi xuất video khi bài viết có nhiều bình luận dài, tối ưu bộ nhớ khởi động, tự động dọn tệp cập nhật cũ và nâng cao độ ổn định khi cài đặt."
+    "Studio thẻ: nâng cấp hiệu ứng đọc từng câu xuống dòng mở rộng thẻ theo nhịp đọc và tách trang thẻ ảnh riêng phía dưới.",
+    "Studio thẻ: tinh gọn giao diện, bỏ bo góc thẻ, đồng bộ giọng đọc OP trên nhiều thẻ và sửa lỗi nhấp nháy nút tùy chọn nâng cao.",
+    "Tối ưu xử lý link chia sẻ Threads (/share/) giúp hạn chế gửi trùng yêu cầu và tăng độ ổn định khi cào bình luận.",
+    "Cải thiện hộp thoại thông báo hướng dẫn khắc phục khi thiếu thư viện hệ thống lúc khởi chạy ứng dụng."
   ],
-  "signature": "8169e172d56c26ea6d2898020492921ad306399d30e2c00f076eb4c1873bc79a42b56c52a65eb77095ef586ab9e0cd57760b4d75b7d35ddceabd499177303506"
+  "signature": "038948028911c758cd4fa9f29c6c27bbbf9662fc58d7002460bdd20d13aac41b7dc0bc1fee4f9afcd0984daa7649ed0d6ef9d213d50a6f5fecbabcfe6dbb700b"
 }
