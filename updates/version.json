@@ -1,17 +1,19 @@
 {
-  "version": "2.7.4",
-  "release_date": "2026-12-02T18:39:27.136569+00:00",
+  "version": "2.8.0",
+  "release_date": "2026-12-04T09:17:33.217327+00:00",
   "min_supported_version": "1.0.0",
   "mandatory": false,
   "channel": "stable",
-  "size_bytes": 144374815,
-  "sha256": "fe577e4935bcddb22e2d03ced6e49feb7b67eb7a3e599e0320c4062a541c8a03",
-  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.7.4/Threads2Video_Setup_v2.7.4.exe",
+  "size_bytes": 145598728,
+  "sha256": "d2af9d70768c3aa849c8ca8fc1e7044fb60d16be687fc9551ca79b9f003b27c1",
+  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.8.0/Threads2Video_Setup_v2.8.0.exe",
   "changelog": [
-    "Studio thẻ: nâng cấp hiệu ứng đọc từng câu xuống dòng mở rộng thẻ theo nhịp đọc và tách trang thẻ ảnh riêng phía dưới.",
-    "Studio thẻ: tinh gọn giao diện, bỏ bo góc thẻ, đồng bộ giọng đọc OP trên nhiều thẻ và sửa lỗi nhấp nháy nút tùy chọn nâng cao.",
-    "Tối ưu xử lý link chia sẻ Threads (/share/) giúp hạn chế gửi trùng yêu cầu và tăng độ ổn định khi cào bình luận.",
-    "Cải thiện hộp thoại thông báo hướng dẫn khắc phục khi thiếu thư viện hệ thống lúc khởi chạy ứng dụng."
+    "Ra mắt tab mới \"💬 Truyện chat\": video kể chuyện dạng tin nhắn nhiều giọng đọc, hỗ trợ chat nhóm, chèn ảnh, ảnh đại diện riêng và hiệu ứng chuyển cảnh.",
+    "AI viết kịch bản truyện chat nhiều phần, kèm hàng đợi viết và dựng hàng loạt từ danh sách ý tưởng.",
+    "Tùy biến thẻ chat (8 chủ đề, 5 phông chữ, 3 kiểu khung, 4 dáng bo góc, màu bong bóng, ảnh nền riêng, tự đổi kiểu) và tự chọn giọng theo giới tính nhân vật.",
+    "Dùng thử 3 ngày: tạo tối đa 30 video đơn lẻ và xuất được CapCut Draft.",
+    "Thêm mục \"Bộ nhớ cho giọng VieNeu\" trong Cài đặt cho máy ít RAM; sửa lỗi tốn nhiều RAM khi văn bản có chuỗi chữ viết dính liền rất dài.",
+    "Sửa lỗi xem trước ảnh trong hộp thoại Hiệu Ứng Ảnh Đính Kèm, tối ưu tốc độ dựng video và tăng độ ổn định khi xuất hàng loạt."
   ],
-  "signature": "038948028911c758cd4fa9f29c6c27bbbf9662fc58d7002460bdd20d13aac41b7dc0bc1fee4f9afcd0984daa7649ed0d6ef9d213d50a6f5fecbabcfe6dbb700b"
+  "signature": "a463ee4d9e32bd6faa66bdf60ebc36899364f7e2238e5034b021ce10f4a7a266e779aaf19f2603b2496a7bdaa13edd5717f1f73156f0f7054189f8d58b0e8101"
 }

@@ -3,13 +3,13 @@
 [![Release](https://img.shields.io/github/v/release/vantaii-cc/thorets?label=Phiên_bản&style=for-the-badge&color=007acc)](https://github.com/vantaii-cc/thorets/releases/latest)
 [![Platform](https://img.shields.io/badge/Nền_tảng-Windows_10_|_11_x64-00b4d8?style=for-the-badge&logo=windows)](https://github.com/vantaii-cc/thorets/releases/latest)
 [![License](https://img.shields.io/badge/Trải_nghiệm-Dùng_thử_miễn_phí-10b981?style=for-the-badge)](https://github.com/vantaii-cc/thorets/releases/latest)
-[![Security](https://img.shields.io/badge/Bảo_mật-Local--First_|_Zero_Telemetry-6366f1?style=for-the-badge)](https://github.com/vantaii-cc/thorets)
+[![Security](https://img.shields.io/badge/Bảo_mật-Local--First-6366f1?style=for-the-badge)](https://github.com/vantaii-cc/thorets)
 
 > **Phần mềm máy trạm hỗ trợ nhà sáng tạo nội dung chuyển đổi các câu chuyện, tâm sự và bài viết thảo luận thành video ngắn dạng thẻ bài sinh động chuẩn 9:16 với giọng đọc AI tiếng Việt tự nhiên và hiệu ứng âm thanh cuốn hút.**
 
 ---
 
-### 📥 Tải Về Ứng Dụng (Trải Nghiệm Miễn Phí 24 Giờ)
+### 📥 Tải Về Ứng Dụng (Trải Nghiệm Miễn Phí 3 Ngày)
 
 Bấm vào liên kết bên dưới để tải gói cài đặt chính thức mới nhất dành cho Windows:
 
@@ -17,7 +17,7 @@ Bấm vào liên kết bên dưới để tải gói cài đặt chính thức m
 
 * ⚡ **Dung lượng:** ~137 MB (Biên dịch C++ độc lập, chạy mượt mà ngay trên máy tính)
 * 🕒 **Cài đặt siêu nhanh:** ~10 giây
-* 🎁 **Chính sách trải nghiệm:** Tự động kích hoạt **24 giờ dùng thử đầy đủ tính năng** ngay lần đầu mở ứng dụng.
+* 🎁 **Chính sách trải nghiệm:** Dùng thử miễn phí **3 ngày** (tối đa 30 video đơn lẻ, gồm cả xuất CapCut Draft) bằng key cấp qua bot hỗ trợ ngay trong hộp thoại bản quyền. Sản xuất hàng loạt dành cho bản Pro.
 * 📜 **Nhật ký cập nhật (Changelog):** Xem chi tiết tính năng mới của từng phiên bản tại mục [Releases](https://github.com/vantaii-cc/thorets/releases).
 
 ---
@@ -52,8 +52,8 @@ Do bản cài đặt mới phát hành ở định dạng độc lập (standalo
 
 ### 🛡️ Cam Kết An Toàn & Bảo Mật Tuyệt Đối (Local-First)
 
-* **Xử lý 100% cục bộ (Local-First):** Toàn bộ quy trình đồ họa, xử lý âm thanh và kết xuất video đều diễn ra hoàn toàn trên thiết bị của bạn.
-* **Không thu thập dữ liệu (Zero Telemetry):** Phần mềm không gửi bất kỳ thông tin cá nhân, nội dung sáng tạo hay tệp tin nào của bạn về máy chủ bên ngoài.
+* **Xử lý cục bộ (Local-First):** Dựng đồ họa, ghép âm thanh và kết xuất video diễn ra trên thiết bị của bạn. Khi chọn giọng đọc online (Edge, CapCut) hoặc dịch bằng AI, đoạn chữ tương ứng được gửi tới nhà cung cấp dịch vụ đó.
+* **Dữ liệu gửi về nhà phát triển:** Video, kịch bản, mật khẩu và cookie không được tải lên. Ứng dụng có gửi dữ liệu kỹ thuật (mã máy, tên ghi trên key, trạng thái bản quyền, phiên bản, hệ điều hành) và báo cáo lỗi, có thể tắt báo cáo lỗi trong Cài đặt. Chi tiết xem [Điều khoản & Bảo mật](assets/TERMS_AND_PRIVACY.txt).
 * **Mã hóa phần cứng Windows DPAPI:** Dữ liệu cấu hình cục bộ được bảo vệ bởi lớp mã hóa DPAPI an toàn của hệ điều hành Windows.
 
 ---
@@ -77,4 +77,4 @@ Mã băm SHA-256 đối chiếu tính toàn vẹn và chữ ký số mật mã h
 ---
 
 ### 📞 Kênh Hỗ Trợ Kỹ Thuật & Cộng Đồng
-* 💬 **Hỗ trợ kỹ thuật & Hướng dẫn sử dụng:** Sau 24 giờ trải nghiệm miễn phí, bạn có thể liên hệ Zalo hỗ trợ kỹ thuật để được hỗ trợ kích hoạt sử dụng lâu dài và tham gia cộng đồng sáng tạo video.
+* 💬 **Hỗ trợ kỹ thuật & Hướng dẫn sử dụng:** Sau 3 ngày dùng thử miễn phí, bạn có thể liên hệ Zalo hỗ trợ kỹ thuật để được hỗ trợ kích hoạt sử dụng lâu dài và tham gia cộng đồng sáng tạo video.
