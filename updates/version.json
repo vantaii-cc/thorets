@@ -1,17 +1,16 @@
 {
-  "version": "2.8.2",
-  "release_date": "2026-12-09T07:20:54.442530+00:00",
+  "version": "2.8.3",
+  "release_date": "2026-12-09T15:58:33.088232+00:00",
   "min_supported_version": "1.0.0",
   "mandatory": false,
   "channel": "stable",
-  "size_bytes": 145709702,
-  "sha256": "e027c640f1ba58a4fe4a545111d546c0a237bdc74b1284a00d4c540afe970cbd",
-  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.8.2/Threads2Video_Setup_v2.8.2.exe",
+  "size_bytes": 145716618,
+  "sha256": "2b11baeafbfb62168e300dc0a18084134e93bfce4e369b2390a2d541e2d67ecd",
+  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.8.3/Threads2Video_Setup_v2.8.3.exe",
   "changelog": [
-    "Thêm nút 📋 Lịch sử cập nhật xem chi tiết các phiên bản, ngày phát hành và nội dung thay đổi ngay trong ứng dụng.",
-    "Tối ưu thanh công cụ trên cùng tự thu gọn gọn gàng khi thu nhỏ cửa sổ.",
-    "Cải thiện thông báo trạng thái gói Dùng thử 3 ngày rõ ràng hơn và cho phép xem ngay video vừa xuất xong.",
-    "Tối ưu hiệu năng, nâng cao độ ổn định khi xuất video, CapCut Draft và xử lý kết nối mạng."
+    "Khắc phục lỗi bộ lọc FFmpeg khi ghép meme với hiệu ứng chuyển động trên các phiên bản FFmpeg mới (v9.1+) và tự động dự phòng mã hóa CPU khi GPU gặp sự cố.",
+    "Hỗ trợ tự động dùng trình duyệt Google Chrome nếu máy tính hoặc VPS chưa cài sẵn Microsoft Edge khi chụp khung Truyện chat và thẻ Threads.",
+    "Phân loại thông báo lỗi ghép video rõ ràng hơn để dễ chẩn đoán khi gặp sự cố."
   ],
-  "signature": "81ffcce294388081d9af1fdb322b7b36a0005b21d792729ffa0c82488e37e9a2293bfb5aa1edf1548936e668b4f7933dfa160260ba259952d9d3f0ba9ba14e05"
+  "signature": "4ccd7a1d55b87c74c6c5311cf00d3f19a6c81fdc11d58a7a8dc4e86b3d2a501c9a1410a917b6176c0e7c3ae531ef5f3739dd97d2c2a4328e28a80c28a3915209"
 }
