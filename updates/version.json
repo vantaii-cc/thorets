@@ -1,17 +1,17 @@
 {
-  "version": "2.8.1",
-  "release_date": "2026-12-06T01:36:19.345240+00:00",
+  "version": "2.8.2",
+  "release_date": "2026-12-09T07:20:54.442530+00:00",
   "min_supported_version": "1.0.0",
-  "mandatory": true,
+  "mandatory": false,
   "channel": "stable",
-  "size_bytes": 145677644,
-  "sha256": "efc2e7696d5283fe0563fc7dd7fa7f2f6d4379231023cd13b35bf5c3bf4b0fc4",
-  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.8.1/Threads2Video_Setup_v2.8.1.exe",
+  "size_bytes": 145709702,
+  "sha256": "e027c640f1ba58a4fe4a545111d546c0a237bdc74b1284a00d4c540afe970cbd",
+  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.8.2/Threads2Video_Setup_v2.8.2.exe",
   "changelog": [
-    "Studio thẻ: nâng cấp hiệu ứng đọc từng câu xuống dòng mở rộng thẻ theo nhịp đọc và tách trang thẻ ảnh riêng phía dưới.",
-    "Studio thẻ: tinh gọn giao diện, bỏ bo góc thẻ, đồng bộ giọng đọc OP trên nhiều thẻ và sửa lỗi nhấp nháy nút tùy chọn nâng cao.",
-    "Tối ưu xử lý link chia sẻ Threads (/share/) giúp hạn chế gửi trùng yêu cầu và tăng độ ổn định khi cào bình luận.",
-    "Cải thiện hộp thoại thông báo khi khởi chạy và nâng cao độ ổn định tổng thể của hệ thống."
+    "Thêm nút 📋 Lịch sử cập nhật xem chi tiết các phiên bản, ngày phát hành và nội dung thay đổi ngay trong ứng dụng.",
+    "Tối ưu thanh công cụ trên cùng tự thu gọn gọn gàng khi thu nhỏ cửa sổ.",
+    "Cải thiện thông báo trạng thái gói Dùng thử 3 ngày rõ ràng hơn và cho phép xem ngay video vừa xuất xong.",
+    "Tối ưu hiệu năng, nâng cao độ ổn định khi xuất video, CapCut Draft và xử lý kết nối mạng."
   ],
-  "signature": "25b51fec989e6a9536496937a43828529a69e478cbeb3f2c21653005d598d1f5fb5b667b0962255f3adb20c8a9064c2b809152913347bbc6d4be7b40a6058203"
+  "signature": "81ffcce294388081d9af1fdb322b7b36a0005b21d792729ffa0c82488e37e9a2293bfb5aa1edf1548936e668b4f7933dfa160260ba259952d9d3f0ba9ba14e05"
 }
