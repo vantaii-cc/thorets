@@ -1,16 +1,16 @@
 {
-  "version": "2.8.3",
-  "release_date": "2026-12-09T15:58:33.088232+00:00",
+  "version": "2.8.4",
+  "release_date": "2026-12-10T03:58:54.850534+00:00",
   "min_supported_version": "1.0.0",
   "mandatory": false,
   "channel": "stable",
-  "size_bytes": 145716618,
-  "sha256": "2b11baeafbfb62168e300dc0a18084134e93bfce4e369b2390a2d541e2d67ecd",
-  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.8.3/Threads2Video_Setup_v2.8.3.exe",
+  "size_bytes": 145750649,
+  "sha256": "398b62d2097675b1b8a5d699872fc1638fad5738f227adec79c470864c020547",
+  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.8.4/Threads2Video_Setup_v2.8.4.exe",
   "changelog": [
-    "Khắc phục lỗi bộ lọc FFmpeg khi ghép meme với hiệu ứng chuyển động trên các phiên bản FFmpeg mới (v9.1+) và tự động dự phòng mã hóa CPU khi GPU gặp sự cố.",
-    "Hỗ trợ tự động dùng trình duyệt Google Chrome nếu máy tính hoặc VPS chưa cài sẵn Microsoft Edge khi chụp khung Truyện chat và thẻ Threads.",
-    "Phân loại thông báo lỗi ghép video rõ ràng hơn để dễ chẩn đoán khi gặp sự cố."
+    "Tăng tốc mở ứng dụng và giảm mạnh lượng RAM tiêu thụ khi khởi động, giúp máy cấu hình yếu vào ứng dụng nhanh và mượt hơn.",
+    "Trì hoãn nạp các thành phần xử lý nền nặng cho tới khi sử dụng tính năng, tránh giật lag lúc vừa mở phần mềm.",
+    "Cải thiện quy trình khởi động lại sau khi cập nhật tự động để hạn chế kẹt tiến trình và tăng độ ổn định tổng thể."
   ],
-  "signature": "4ccd7a1d55b87c74c6c5311cf00d3f19a6c81fdc11d58a7a8dc4e86b3d2a501c9a1410a917b6176c0e7c3ae531ef5f3739dd97d2c2a4328e28a80c28a3915209"
+  "signature": "8b46ead5fc0430cf8ce769c58b94939508e89ab8ce2c5c3a3815c1bae37c7fd97b063076fa2abe1ac6f9b5e277f7f55eba6753a74ac720e3d49505a7fef70d02"
 }
