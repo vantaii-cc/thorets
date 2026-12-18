@@ -1,16 +1,16 @@
 {
-  "version": "2.8.5",
-  "release_date": "2026-12-15T17:15:28.870670+00:00",
+  "version": "2.8.6",
+  "release_date": "2026-12-18T05:01:00.413457+00:00",
   "min_supported_version": "1.0.0",
   "mandatory": false,
   "channel": "stable",
-  "size_bytes": 146499246,
-  "sha256": "702b9b4e914e441f34c153fbb96e5da2a228b77d5884f5cc1c4f15b8948f2781",
-  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.8.5/Threads2Video_Setup_v2.8.5.exe",
+  "size_bytes": 146550478,
+  "sha256": "23540c834b77b330db790fed15d3abb4e71bbf40e36f759d6c927a6aebadc3a9",
+  "download_url": "https://github.com/vantaii-cc/thorets/releases/download/v2.8.6/Threads2Video_Setup_v2.8.6.exe",
   "changelog": [
-    "Thêm cảnh báo chủ động khi dung lượng ổ đĩa sắp đầy hoặc RAM khả dụng thấp lúc khởi động và trước khi tạo video.",
-    "Tối ưu kết nối dịch thuật Gemini AI: dùng mặc định Gemini 3.5 Flash-Lite, tăng thời gian chờ và tự động thử lại/chuyển dự phòng khi quá tải.",
-    "Cải thiện độ ổn định khi tải và chuẩn bị FFmpeg lần đầu trên Windows, đồng thời báo lỗi rõ ràng hơn khi thiếu tệp đầu vào."
+    "Tự động thử lại khi giọng đọc CapCut gặp giới hạn tốc độ (code 3100) và tối ưu luồng xử lý song song để giảm gián đoạn khi tạo video.",
+    "Tự động chuyển cấu hình Gemini mặc định sang Gemini 3.5 Flash-Lite ổn định hơn, đồng thời phân loại rõ lỗi máy chủ AI quá tải (HTTP 5xx).",
+    "Cập nhật biểu tượng ứng dụng và nâng cao độ ổn định tổng thể."
   ],
-  "signature": "0c0ad11ce633753a9ba0ee9a0052c96ee42cb1905c99d2dc73e7d8fc733fdb736260f7e369cb039cdc4301879a077ca30e514e47a5aaa0242baeb93492efe10a"
+  "signature": "6b4729c74a127a5d8619e9e9655df043b54dcbb413cb2d4ec303d42797a56d1b968b3393a30aa78502456035f76e8a259defec859a3cd5c0d8fc2c134f998703"
 }
